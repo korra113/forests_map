@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T17:32:52.047Z",
-  "expiresAt": 1797701572048,
+  "updatedAt": "2026-12-19T04:36:52.690Z",
+  "expiresAt": 1797741412690,
   "templates": {
-    "height": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/870943905f9958d9a02103c731985c61-509e0ca1f88881cf6293f2e818f5ae14/tiles/{z}/{x}/{y}",
-    "mask": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/756cd14222ba076f455eb17dda47d862-5b64f7ec9b306a7c3e608923286cc81f/tiles/{z}/{x}/{y}",
-    "species": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/5c2ede4e580d7e2522e604660d26bcd0-67a24edc00fc2abc0c31340aa9698732/tiles/{z}/{x}/{y}",
-    "water": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/4bffce3c1fd0345b32701b123c44a73b-2ba4b52f689a1844f4570a2880d312e2/tiles/{z}/{x}/{y}",
-    "fabdem": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/852e87aa8bcb641191949cac6623cfd9-ec799d1fd0e5441c83f8fb6e36761f22/tiles/{z}/{x}/{y}",
-    "copernicus": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/35c0a95dc69ada163efc5be4aaf6f0cd-4df2912fa0f8d741be07b7f04de1120a/tiles/{z}/{x}/{y}"
+    "height": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/870943905f9958d9a02103c731985c61-2ebda2dc2827cd3555c4682ca3dbd7c7/tiles/{z}/{x}/{y}",
+    "mask": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/756cd14222ba076f455eb17dda47d862-8a01d0907a05195c8f3a14195868444c/tiles/{z}/{x}/{y}",
+    "species": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/5c2ede4e580d7e2522e604660d26bcd0-38a5a954b6a6629c2323e42b685e5f56/tiles/{z}/{x}/{y}",
+    "water": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/4bffce3c1fd0345b32701b123c44a73b-879f338290cf56d819295a6854a4f0f6/tiles/{z}/{x}/{y}",
+    "fabdem": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/852e87aa8bcb641191949cac6623cfd9-c94f74e7ed773744187fcdd3fd620e21/tiles/{z}/{x}/{y}",
+    "copernicus": "https://earthengine.googleapis.com/v1/projects/gemini-5-449315/maps/35c0a95dc69ada163efc5be4aaf6f0cd-a6b13abc1bc14a61f2a32978d84e94f0/tiles/{z}/{x}/{y}"
   },
   "v2": {
     "directMirrors": [
